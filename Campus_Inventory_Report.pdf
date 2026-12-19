@@ -1,0 +1,146 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [ 5 0 R 7 0 R 9 0 R ] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4326 >>
+stream
+BT /F2 16 Tf 0.1 0.12 0.16 rg 48 788 Td (CAMPUS LAB - COMPLETE EQUIPMENT INVENTORY REPORT) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 767 Td (Generated At: 2026-12-19 13:45) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 752 Td (Total Catalog Items: 15) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 737 Td (Total Physical Units: 172) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 722 Td (Available Units: 163) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 707 Td (Damaged Units: 1) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 692 Td (Items Under Maintenance: 1) Tj ET
+BT /F2 12 Tf 0.1 0.12 0.16 rg 48 664 Td (1. Laboratory-Wise Stock Breakdown) Tj ET
+0.75 0.78 0.82 RG 0.7 w 48 649 m 547 649 l S
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 639 Td (- PHY-1 \(Lab 1\) | Catalog Items: 3 | Available: 22 / 30 units) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 624 Td (- PHY-2 \(Lab 2\) | Catalog Items: 1 | Available: 14 / 14 units) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 609 Td (- PHY-3 \(Lab 3\) | Catalog Items: 1 | Available: 15 / 15 units) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 594 Td (- PHY-4 \(Lab 4\) | Catalog Items: 1 | Available: 14 / 14 units) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 579 Td (- PHY-5 \(Lab 5\) | Catalog Items: 1 | Available: 6 / 6 units) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 564 Td (- CHM-1 \(Lab 1\) | Catalog Items: 2 | Available: 31 / 32 units) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 549 Td (- CHM-2 \(Lab 2\) | Catalog Items: 2 | Available: 34 / 34 units) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 534 Td (- CHM-3 \(Lab 3\) | Catalog Items: 1 | Available: 4 / 4 units) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 519 Td (- CHM-4 \(Lab 4\) | Catalog Items: 2 | Available: 20 / 20 units) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 504 Td (- CHM-5 \(Lab 5\) | Catalog Items: 1 | Available: 3 / 3 units) Tj ET
+BT /F2 12 Tf 0.1 0.12 0.16 rg 48 476 Td (2. Detailed Equipment Catalog) Tj ET
+0.75 0.78 0.82 RG 0.7 w 48 461 m 547 461 l S
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 451 Td ([EQ-PHY-0001] Optical Bench & Laser Diffraction Kit \(Physics Apparatus Kit\) | Lab:) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 436 Td (PHY-1 | Stock: 11/12 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 421 Td (Condition: Excellent | Status: Partially In Use | Manufacturer: Thorlabs | Setup:) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 406 Td (He-Ne 632.8nm Laser | Bundle: 1.5m Optical Rail, Single/Double Slits, Convex Lens,) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 391 Td (Screen, Vernier Carrier) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 363 Td ([EQ-PHY-0002] Newton's Rings Interferometer Set \(Physics Apparatus Kit\) | Lab: PHY-1 |) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 348 Td (Stock: 5/10 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 333 Td (Condition: Good | Status: Partially In Use | Manufacturer: OptoSci | Setup: Sodium) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 318 Td (Vapor 589nm | Bundle: Plano-Convex Lens, Optical Flat, Travelling Microscope,) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 303 Td (Condenser) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 275 Td ([EQ-MSI-0001] Vernier Prism Spectrometer \(Measuring Instrument\) | Lab: PHY-1 | Stock:) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 260 Td (6/8 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 245 Td (Condition: Good | Status: Partially In Use | Manufacturer: Olympus Edu | Range: 0) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 230 Td (- 360 deg \(1 arcmin vernier\) | Calibrated: Yes) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 202 Td ([EQ-MSI-0002] Analytical Balance \(0.1 mg\) \(Measuring Instrument\) | Lab: CHM-2 | Stock:) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 187 Td (10/10 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 172 Td (Condition: Excellent | Status: Available | Manufacturer: Sartorius | Range:) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 157 Td (0.0001g - 220g | Calibrated: Yes) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 129 Td ([EQ-MSI-0003] UV-Vis Double-Beam Spectrophotometer \(Measuring Instrument\) | Lab: CHM-3) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 114 Td (| Stock: 4/4 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 99 Td (Condition: Good | Status: Available | Manufacturer: Shimadzu | Range: 190 - 1100) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 84 Td (nm | Calibrated: Yes) Tj ET
+BT /F1 8 Tf 0.45 0.48 0.54 rg 48 24 Td (Campus Lab Equipment Inventory Report  |  Page 1 of 3) Tj ET
+
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 4561 >>
+stream
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 788 Td ([EQ-MSI-0004] Digital pH & Conductivity Meter \(Measuring Instrument\) | Lab: CHM-1 |) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 773 Td (Stock: 11/12 \(Damaged: 1\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 758 Td (Condition: Fair | Status: Partially In Use | Manufacturer: Thermo Scientific |) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 743 Td (Range: 0.00 - 14.00 pH / 0-200 mS | Calibrated: Yes) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 715 Td ([EQ-GLS-0001] Borosilicate Acid-Base Titration Set \(Chemical Glassware\) | Lab: CHM-1 |) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 700 Td (Stock: 20/20 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 685 Td (Condition: Good | Status: Available | Manufacturer: Borosil | Rating/Spec: 50mL) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 670 Td (Burette, 250mL Conical Flask, 25mL Pipette | Safety Gear: Required) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 642 Td ([EQ-GLS-0002] Fractional Distillation Glassware Kit \(Chemical Glassware\) | Lab: CHM-4) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 627 Td (| Stock: 8/8 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 612 Td (Condition: Excellent | Status: Available | Manufacturer: Pyrex | Rating/Spec:) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 597 Td (250mL RB Flask, Vigreux Column, Liebig Condenser | Safety Gear: Required) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 569 Td ([EQ-THM-0001] Digital Magnetic Stirrer & Hotplate \(Thermal & Safety Gear\) | Lab: CHM-4) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 554 Td (| Stock: 12/12 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 539 Td (Condition: Good | Status: Available | Manufacturer: IKA | Rating/Spec: 1500 RPM /) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 524 Td (up to 340 C | Safety Gear: Required) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 496 Td ([EQ-THM-0002] High-Temp Muffle Furnace \(1100C\) \(Thermal & Safety Gear\) | Lab: CHM-5 |) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 481 Td (Stock: 3/3 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 466 Td (Condition: Fair | Status: Under Maintenance | Manufacturer: Nabertherm |) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 451 Td (Rating/Spec: 300 - 1100 C / 3.0 kW | Safety Gear: Required) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 423 Td ([EQ-SNS-0001] Photogate & Ultrasonic Motion Logger \(Sensor & Data Logger\) | Lab: PHY-4) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 408 Td (| Stock: 14/14 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 393 Td (Condition: Excellent | Status: Available | Manufacturer: PASCO | Rating/Spec: 0.1) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 378 Td (ms timing / USB-C Telemetry | Safety Gear: Standard) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 350 Td ([EQ-PHY-0003] Bomb Calorimeter & Thermodynamics Kit \(Physics Apparatus Kit\) | Lab:) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 335 Td (PHY-5 | Stock: 6/6 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 320 Td (Condition: Good | Status: Available | Manufacturer: Parr Instrument | Setup:) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 305 Td (Digital Pt100 RTD | Bundle: Ignition Cup, Oxygen Vessel, Digital Thermometer, Motor) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 290 Td (Stirrer) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 262 Td ([EQ-PHY-0004] Convex Lens Focal Length Bench \(Physics Apparatus Kit\) | Lab: PHY-2 |) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 247 Td (Stock: 14/14 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 232 Td (Condition: Excellent | Status: Available | Manufacturer: OptoSci | Setup:) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 217 Td (Illuminated Object Pin | Bundle: Optical Bench, Convex Lens Holder, Screen, Parallax) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 202 Td (Pins) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 174 Td ([EQ-MSI-0005] Simple Pendulum & Digital Timer Set \(Measuring Instrument\) | Lab: PHY-3) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 159 Td (| Stock: 15/15 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 144 Td (Condition: Good | Status: Available | Manufacturer: PASCO | Range: 0.01 s) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 129 Td (resolution | Calibrated: Yes) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 101 Td ([EQ-GLS-0003] Qualitative Salt Analysis Kit \(Chemical Glassware\) | Lab: CHM-2 | Stock:) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 86 Td (24/24 \(Damaged: 0\)) Tj ET
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 71 Td (Condition: Excellent | Status: Available | Manufacturer: Borosil | Rating/Spec: 12) Tj ET
+BT /F1 8 Tf 0.45 0.48 0.54 rg 48 24 Td (Campus Lab Equipment Inventory Report  |  Page 2 of 3) Tj ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 217 >>
+stream
+BT /F1 10 Tf 0.1 0.12 0.16 rg 48 788 Td (Borosilicate Tubes, Wire Loop, Dropper Rack | Safety Gear: Required) Tj ET
+BT /F1 8 Tf 0.45 0.48 0.54 rg 48 24 Td (Campus Lab Equipment Inventory Report  |  Page 3 of 3) Tj ET
+
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000129 00000 n 
+0000000226 00000 n 
+0000000328 00000 n 
+0000000464 00000 n 
+0000004842 00000 n 
+0000004978 00000 n 
+0000009591 00000 n 
+0000009728 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+9997
+%%EOF
